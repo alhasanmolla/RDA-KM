@@ -1,0 +1,601 @@
+dataset,contamination,seed,method,inlier_ari
+iris,0.0,0,RDA-KM,0.432804702527474
+iris,0.0,0,KMeans++ (10 restarts),0.6201351808870379
+iris,0.0,0,Huber K-Means,0.6201351808870379
+iris,0.0,0,Student-t EM (diag),0.44284561381986215
+iris,0.0,0,Trimmed K-Means (oracle),0.6201351808870379
+iris,0.0,1,RDA-KM,0.432804702527474
+iris,0.0,1,KMeans++ (10 restarts),0.6201351808870379
+iris,0.0,1,Huber K-Means,0.6201351808870379
+iris,0.0,1,Student-t EM (diag),0.8342589385759397
+iris,0.0,1,Trimmed K-Means (oracle),0.6201351808870379
+iris,0.0,2,RDA-KM,0.6100728505285608
+iris,0.0,2,KMeans++ (10 restarts),0.6201351808870379
+iris,0.0,2,Huber K-Means,0.6201351808870379
+iris,0.0,2,Student-t EM (diag),0.8342589385759397
+iris,0.0,2,Trimmed K-Means (oracle),0.6201351808870379
+iris,0.0,3,RDA-KM,0.6100728505285608
+iris,0.0,3,KMeans++ (10 restarts),0.6201351808870379
+iris,0.0,3,Huber K-Means,0.6201351808870379
+iris,0.0,3,Student-t EM (diag),0.8342589385759397
+iris,0.0,3,Trimmed K-Means (oracle),0.6201351808870379
+iris,0.0,4,RDA-KM,0.6100728505285608
+iris,0.0,4,KMeans++ (10 restarts),0.6100728505285608
+iris,0.0,4,Huber K-Means,0.6201351808870379
+iris,0.0,4,Student-t EM (diag),0.8342589385759397
+iris,0.0,4,Trimmed K-Means (oracle),0.5923326221845838
+iris,0.0,5,RDA-KM,0.6410058621782706
+iris,0.0,5,KMeans++ (10 restarts),0.6201351808870379
+iris,0.0,5,Huber K-Means,0.6201351808870379
+iris,0.0,5,Student-t EM (diag),0.8342589385759397
+iris,0.0,5,Trimmed K-Means (oracle),0.5923326221845838
+iris,0.0,6,RDA-KM,0.6100728505285608
+iris,0.0,6,KMeans++ (10 restarts),0.5923326221845838
+iris,0.0,6,Huber K-Means,0.6201351808870379
+iris,0.0,6,Student-t EM (diag),0.8342589385759397
+iris,0.0,6,Trimmed K-Means (oracle),0.5923326221845838
+iris,0.0,7,RDA-KM,0.6100728505285608
+iris,0.0,7,KMeans++ (10 restarts),0.6201351808870379
+iris,0.0,7,Huber K-Means,0.6201351808870379
+iris,0.0,7,Student-t EM (diag),0.8342589385759397
+iris,0.0,7,Trimmed K-Means (oracle),0.6201351808870379
+iris,0.0,8,RDA-KM,0.6100728505285608
+iris,0.0,8,KMeans++ (10 restarts),0.6201351808870379
+iris,0.0,8,Huber K-Means,0.6201351808870379
+iris,0.0,8,Student-t EM (diag),0.8342589385759397
+iris,0.0,8,Trimmed K-Means (oracle),0.5923326221845838
+iris,0.0,9,RDA-KM,0.6100728505285608
+iris,0.0,9,KMeans++ (10 restarts),0.6201351808870379
+iris,0.0,9,Huber K-Means,0.6201351808870379
+iris,0.0,9,Student-t EM (diag),0.8342589385759397
+iris,0.0,9,Trimmed K-Means (oracle),0.6201351808870379
+iris,0.1,0,RDA-KM,0.5681159420289855
+iris,0.1,0,KMeans++ (10 restarts),0.5681159420289855
+iris,0.1,0,Huber K-Means,0.5681159420289855
+iris,0.1,0,Student-t EM (diag),0.5681159420289855
+iris,0.1,0,Trimmed K-Means (oracle),0.5657466140922338
+iris,0.1,1,RDA-KM,0.5681159420289855
+iris,0.1,1,KMeans++ (10 restarts),0.0
+iris,0.1,1,Huber K-Means,0.5681159420289855
+iris,0.1,1,Student-t EM (diag),0.5681159420289855
+iris,0.1,1,Trimmed K-Means (oracle),0.5657466140922338
+iris,0.1,2,RDA-KM,0.5681159420289855
+iris,0.1,2,KMeans++ (10 restarts),0.5681159420289855
+iris,0.1,2,Huber K-Means,0.6100728505285608
+iris,0.1,2,Student-t EM (diag),0.0
+iris,0.1,2,Trimmed K-Means (oracle),0.5657466140922338
+iris,0.1,3,RDA-KM,0.5681159420289855
+iris,0.1,3,KMeans++ (10 restarts),0.0
+iris,0.1,3,Huber K-Means,0.5681159420289855
+iris,0.1,3,Student-t EM (diag),0.5681159420289855
+iris,0.1,3,Trimmed K-Means (oracle),0.5657466140922338
+iris,0.1,4,RDA-KM,0.0
+iris,0.1,4,KMeans++ (10 restarts),0.0
+iris,0.1,4,Huber K-Means,0.5681159420289855
+iris,0.1,4,Student-t EM (diag),0.0
+iris,0.1,4,Trimmed K-Means (oracle),0.00036284338590934
+iris,0.1,5,RDA-KM,0.5681159420289855
+iris,0.1,5,KMeans++ (10 restarts),0.0
+iris,0.1,5,Huber K-Means,0.5681159420289855
+iris,0.1,5,Student-t EM (diag),0.0
+iris,0.1,5,Trimmed K-Means (oracle),0.00036284338590934
+iris,0.1,6,RDA-KM,0.5681159420289855
+iris,0.1,6,KMeans++ (10 restarts),0.5681159420289855
+iris,0.1,6,Huber K-Means,0.5681159420289855
+iris,0.1,6,Student-t EM (diag),0.0
+iris,0.1,6,Trimmed K-Means (oracle),0.5987784988501511
+iris,0.1,7,RDA-KM,0.6201351808870379
+iris,0.1,7,KMeans++ (10 restarts),0.0
+iris,0.1,7,Huber K-Means,0.5681159420289855
+iris,0.1,7,Student-t EM (diag),0.0
+iris,0.1,7,Trimmed K-Means (oracle),0.5637510205230709
+iris,0.1,8,RDA-KM,0.5681159420289855
+iris,0.1,8,KMeans++ (10 restarts),0.0
+iris,0.1,8,Huber K-Means,0.0
+iris,0.1,8,Student-t EM (diag),0.0
+iris,0.1,8,Trimmed K-Means (oracle),0.00036284338590934
+iris,0.1,9,RDA-KM,0.6100728505285608
+iris,0.1,9,KMeans++ (10 restarts),0.5681159420289855
+iris,0.1,9,Huber K-Means,0.5681159420289855
+iris,0.1,9,Student-t EM (diag),0.5681159420289855
+iris,0.1,9,Trimmed K-Means (oracle),0.5657466140922338
+iris,0.2,0,RDA-KM,0.5681159420289855
+iris,0.2,0,KMeans++ (10 restarts),0.0
+iris,0.2,0,Huber K-Means,0.5681159420289855
+iris,0.2,0,Student-t EM (diag),0.0
+iris,0.2,0,Trimmed K-Means (oracle),7.3058760247632665e-06
+iris,0.2,1,RDA-KM,0.0
+iris,0.2,1,KMeans++ (10 restarts),0.0
+iris,0.2,1,Huber K-Means,0.5681159420289855
+iris,0.2,1,Student-t EM (diag),0.0
+iris,0.2,1,Trimmed K-Means (oracle),7.3058760247632665e-06
+iris,0.2,2,RDA-KM,0.5681159420289855
+iris,0.2,2,KMeans++ (10 restarts),0.0
+iris,0.2,2,Huber K-Means,0.5681159420289855
+iris,0.2,2,Student-t EM (diag),0.0
+iris,0.2,2,Trimmed K-Means (oracle),0.5923326221845838
+iris,0.2,3,RDA-KM,0.5681159420289855
+iris,0.2,3,KMeans++ (10 restarts),0.0
+iris,0.2,3,Huber K-Means,0.5681159420289855
+iris,0.2,3,Student-t EM (diag),0.0
+iris,0.2,3,Trimmed K-Means (oracle),0.5637510205230709
+iris,0.2,4,RDA-KM,0.0
+iris,0.2,4,KMeans++ (10 restarts),0.0
+iris,0.2,4,Huber K-Means,0.0
+iris,0.2,4,Student-t EM (diag),0.0
+iris,0.2,4,Trimmed K-Means (oracle),7.3058760247632665e-06
+iris,0.2,5,RDA-KM,0.5681159420289855
+iris,0.2,5,KMeans++ (10 restarts),0.0
+iris,0.2,5,Huber K-Means,0.5681159420289855
+iris,0.2,5,Student-t EM (diag),0.0
+iris,0.2,5,Trimmed K-Means (oracle),0.5987784988501511
+iris,0.2,6,RDA-KM,0.5681159420289855
+iris,0.2,6,KMeans++ (10 restarts),0.0
+iris,0.2,6,Huber K-Means,0.5681159420289855
+iris,0.2,6,Student-t EM (diag),0.0
+iris,0.2,6,Trimmed K-Means (oracle),0.5987784988501511
+iris,0.2,7,RDA-KM,0.5681159420289855
+iris,0.2,7,KMeans++ (10 restarts),0.0
+iris,0.2,7,Huber K-Means,0.5681159420289855
+iris,0.2,7,Student-t EM (diag),0.0
+iris,0.2,7,Trimmed K-Means (oracle),0.5637510205230709
+iris,0.2,8,RDA-KM,0.5681159420289855
+iris,0.2,8,KMeans++ (10 restarts),0.0
+iris,0.2,8,Huber K-Means,0.5681159420289855
+iris,0.2,8,Student-t EM (diag),0.0
+iris,0.2,8,Trimmed K-Means (oracle),0.5637510205230709
+iris,0.2,9,RDA-KM,0.6100728505285608
+iris,0.2,9,KMeans++ (10 restarts),0.0
+iris,0.2,9,Huber K-Means,0.6011286543750637
+iris,0.2,9,Student-t EM (diag),0.0
+iris,0.2,9,Trimmed K-Means (oracle),0.5637510205230709
+wine,0.0,0,RDA-KM,0.9148795960669529
+wine,0.0,0,KMeans++ (10 restarts),0.8974949815093207
+wine,0.0,0,Huber K-Means,0.8974949815093207
+wine,0.0,0,Student-t EM (diag),0.8319281215759108
+wine,0.0,0,Trimmed K-Means (oracle),0.8974949815093207
+wine,0.0,1,RDA-KM,0.9148795960669529
+wine,0.0,1,KMeans++ (10 restarts),0.8974949815093207
+wine,0.0,1,Huber K-Means,0.8974949815093207
+wine,0.0,1,Student-t EM (diag),0.8319281215759108
+wine,0.0,1,Trimmed K-Means (oracle),0.8974949815093207
+wine,0.0,2,RDA-KM,0.9148795960669529
+wine,0.0,2,KMeans++ (10 restarts),0.8974949815093207
+wine,0.0,2,Huber K-Means,0.8974949815093207
+wine,0.0,2,Student-t EM (diag),0.8319281215759108
+wine,0.0,2,Trimmed K-Means (oracle),0.8974949815093207
+wine,0.0,3,RDA-KM,0.38148876747094
+wine,0.0,3,KMeans++ (10 restarts),0.8974949815093207
+wine,0.0,3,Huber K-Means,0.8974949815093207
+wine,0.0,3,Student-t EM (diag),0.8319281215759108
+wine,0.0,3,Trimmed K-Means (oracle),0.8974949815093207
+wine,0.0,4,RDA-KM,0.9148795960669529
+wine,0.0,4,KMeans++ (10 restarts),0.8974949815093207
+wine,0.0,4,Huber K-Means,0.8974949815093207
+wine,0.0,4,Student-t EM (diag),0.8319281215759108
+wine,0.0,4,Trimmed K-Means (oracle),0.8974949815093207
+wine,0.0,5,RDA-KM,0.9148795960669529
+wine,0.0,5,KMeans++ (10 restarts),0.8974949815093207
+wine,0.0,5,Huber K-Means,0.8974949815093207
+wine,0.0,5,Student-t EM (diag),0.8319281215759108
+wine,0.0,5,Trimmed K-Means (oracle),0.9148795960669529
+wine,0.0,6,RDA-KM,0.9148795960669529
+wine,0.0,6,KMeans++ (10 restarts),0.9148795960669529
+wine,0.0,6,Huber K-Means,0.8974949815093207
+wine,0.0,6,Student-t EM (diag),0.8319281215759108
+wine,0.0,6,Trimmed K-Means (oracle),0.8803997758776985
+wine,0.0,7,RDA-KM,0.9148795960669529
+wine,0.0,7,KMeans++ (10 restarts),0.8974949815093207
+wine,0.0,7,Huber K-Means,0.8974949815093207
+wine,0.0,7,Student-t EM (diag),0.8319281215759108
+wine,0.0,7,Trimmed K-Means (oracle),0.8974949815093207
+wine,0.0,8,RDA-KM,0.9148795960669529
+wine,0.0,8,KMeans++ (10 restarts),0.8974949815093207
+wine,0.0,8,Huber K-Means,0.8974949815093207
+wine,0.0,8,Student-t EM (diag),0.8319281215759108
+wine,0.0,8,Trimmed K-Means (oracle),0.8974949815093207
+wine,0.0,9,RDA-KM,0.9148795960669529
+wine,0.0,9,KMeans++ (10 restarts),0.8974949815093207
+wine,0.0,9,Huber K-Means,0.8974949815093207
+wine,0.0,9,Student-t EM (diag),0.8319281215759108
+wine,0.0,9,Trimmed K-Means (oracle),0.8974949815093207
+wine,0.1,0,RDA-KM,0.37431449262136857
+wine,0.1,0,KMeans++ (10 restarts),0.0
+wine,0.1,0,Huber K-Means,0.3859099088888125
+wine,0.1,0,Student-t EM (diag),0.36739653939220057
+wine,0.1,0,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,0.1,1,RDA-KM,0.37431449262136857
+wine,0.1,1,KMeans++ (10 restarts),0.0
+wine,0.1,1,Huber K-Means,0.3631233697251654
+wine,0.1,1,Student-t EM (diag),0.0
+wine,0.1,1,Trimmed K-Means (oracle),-0.00381934509398756
+wine,0.1,2,RDA-KM,0.37105743644151495
+wine,0.1,2,KMeans++ (10 restarts),0.0
+wine,0.1,2,Huber K-Means,0.8950582389649661
+wine,0.1,2,Student-t EM (diag),0.0
+wine,0.1,2,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,0.1,3,RDA-KM,0.38872424979619347
+wine,0.1,3,KMeans++ (10 restarts),0.0
+wine,0.1,3,Huber K-Means,0.38872424979619347
+wine,0.1,3,Student-t EM (diag),0.0
+wine,0.1,3,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,0.1,4,RDA-KM,0.0
+wine,0.1,4,KMeans++ (10 restarts),0.0
+wine,0.1,4,Huber K-Means,0.0
+wine,0.1,4,Student-t EM (diag),0.0
+wine,0.1,4,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,0.1,5,RDA-KM,0.8974949815093207
+wine,0.1,5,KMeans++ (10 restarts),0.0
+wine,0.1,5,Huber K-Means,0.37431449262136857
+wine,0.1,5,Student-t EM (diag),0.0
+wine,0.1,5,Trimmed K-Means (oracle),-0.00381934509398756
+wine,0.1,6,RDA-KM,0.38872424979619347
+wine,0.1,6,KMeans++ (10 restarts),0.0
+wine,0.1,6,Huber K-Means,0.3859099088888125
+wine,0.1,6,Student-t EM (diag),0.0
+wine,0.1,6,Trimmed K-Means (oracle),0.37617300540451504
+wine,0.1,7,RDA-KM,0.38872424979619347
+wine,0.1,7,KMeans++ (10 restarts),0.0
+wine,0.1,7,Huber K-Means,0.3555605140270682
+wine,0.1,7,Student-t EM (diag),0.0
+wine,0.1,7,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,0.1,8,RDA-KM,0.38872424979619347
+wine,0.1,8,KMeans++ (10 restarts),0.0
+wine,0.1,8,Huber K-Means,0.38872424979619347
+wine,0.1,8,Student-t EM (diag),0.0
+wine,0.1,8,Trimmed K-Means (oracle),-0.005441973296580639
+wine,0.1,9,RDA-KM,0.8974949815093207
+wine,0.1,9,KMeans++ (10 restarts),0.0
+wine,0.1,9,Huber K-Means,0.8974949815093207
+wine,0.1,9,Student-t EM (diag),0.0
+wine,0.1,9,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,0.2,0,RDA-KM,0.38872424979619347
+wine,0.2,0,KMeans++ (10 restarts),0.0
+wine,0.2,0,Huber K-Means,0.3932758057245607
+wine,0.2,0,Student-t EM (diag),0.0
+wine,0.2,0,Trimmed K-Means (oracle),-0.005179350377350337
+wine,0.2,1,RDA-KM,0.38872424979619347
+wine,0.2,1,KMeans++ (10 restarts),0.0
+wine,0.2,1,Huber K-Means,0.3932758057245607
+wine,0.2,1,Student-t EM (diag),0.0
+wine,0.2,1,Trimmed K-Means (oracle),-0.005179350377350337
+wine,0.2,2,RDA-KM,0.0
+wine,0.2,2,KMeans++ (10 restarts),0.0
+wine,0.2,2,Huber K-Means,0.0
+wine,0.2,2,Student-t EM (diag),0.0
+wine,0.2,2,Trimmed K-Means (oracle),-0.009218006796715968
+wine,0.2,3,RDA-KM,0.0
+wine,0.2,3,KMeans++ (10 restarts),0.0
+wine,0.2,3,Huber K-Means,0.0
+wine,0.2,3,Student-t EM (diag),0.0
+wine,0.2,3,Trimmed K-Means (oracle),-0.005179350377350337
+wine,0.2,4,RDA-KM,0.0
+wine,0.2,4,KMeans++ (10 restarts),0.0
+wine,0.2,4,Huber K-Means,0.0
+wine,0.2,4,Student-t EM (diag),0.0
+wine,0.2,4,Trimmed K-Means (oracle),-0.005179350377350337
+wine,0.2,5,RDA-KM,0.37431449262136857
+wine,0.2,5,KMeans++ (10 restarts),0.0
+wine,0.2,5,Huber K-Means,0.37431449262136857
+wine,0.2,5,Student-t EM (diag),0.0
+wine,0.2,5,Trimmed K-Means (oracle),-0.01080793004986345
+wine,0.2,6,RDA-KM,0.0
+wine,0.2,6,KMeans++ (10 restarts),0.0
+wine,0.2,6,Huber K-Means,0.3844533416126258
+wine,0.2,6,Student-t EM (diag),0.0
+wine,0.2,6,Trimmed K-Means (oracle),0.37476493936816224
+wine,0.2,7,RDA-KM,0.8974949815093207
+wine,0.2,7,KMeans++ (10 restarts),0.0
+wine,0.2,7,Huber K-Means,0.5034248149920688
+wine,0.2,7,Student-t EM (diag),0.0
+wine,0.2,7,Trimmed K-Means (oracle),-0.005179350377350337
+wine,0.2,8,RDA-KM,0.37105743644151495
+wine,0.2,8,KMeans++ (10 restarts),0.0
+wine,0.2,8,Huber K-Means,0.0
+wine,0.2,8,Student-t EM (diag),0.0
+wine,0.2,8,Trimmed K-Means (oracle),0.37476493936816224
+wine,0.2,9,RDA-KM,0.8974949815093207
+wine,0.2,9,KMeans++ (10 restarts),0.0
+wine,0.2,9,Huber K-Means,0.38872424979619347
+wine,0.2,9,Student-t EM (diag),0.0
+wine,0.2,9,Trimmed K-Means (oracle),-0.005179350377350337
+breast_cancer,0.0,0,RDA-KM,0.6945559834654139
+breast_cancer,0.0,0,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,0.0,0,Huber K-Means,0.6826899349326936
+breast_cancer,0.0,0,Student-t EM (diag),0.780019075563066
+breast_cancer,0.0,0,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,0.0,1,RDA-KM,0.6945559834654139
+breast_cancer,0.0,1,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,0.0,1,Huber K-Means,0.6826899349326936
+breast_cancer,0.0,1,Student-t EM (diag),0.7738039683582408
+breast_cancer,0.0,1,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,0.0,2,RDA-KM,0.6945559834654139
+breast_cancer,0.0,2,KMeans++ (10 restarts),0.6707206476880808
+breast_cancer,0.0,2,Huber K-Means,0.6826899349326936
+breast_cancer,0.0,2,Student-t EM (diag),0.780019075563066
+breast_cancer,0.0,2,Trimmed K-Means (oracle),0.6707206476880808
+breast_cancer,0.0,3,RDA-KM,0.6945559834654139
+breast_cancer,0.0,3,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,0.0,3,Huber K-Means,0.6826899349326936
+breast_cancer,0.0,3,Student-t EM (diag),0.780019075563066
+breast_cancer,0.0,3,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,0.0,4,RDA-KM,0.6945559834654139
+breast_cancer,0.0,4,KMeans++ (10 restarts),0.6707206476880808
+breast_cancer,0.0,4,Huber K-Means,0.6826899349326936
+breast_cancer,0.0,4,Student-t EM (diag),0.780019075563066
+breast_cancer,0.0,4,Trimmed K-Means (oracle),0.6707206476880808
+breast_cancer,0.0,5,RDA-KM,0.6945559834654139
+breast_cancer,0.0,5,KMeans++ (10 restarts),0.6707206476880808
+breast_cancer,0.0,5,Huber K-Means,0.6826899349326936
+breast_cancer,0.0,5,Student-t EM (diag),0.780019075563066
+breast_cancer,0.0,5,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,0.0,6,RDA-KM,0.6945559834654139
+breast_cancer,0.0,6,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,0.0,6,Huber K-Means,0.6826899349326936
+breast_cancer,0.0,6,Student-t EM (diag),0.780019075563066
+breast_cancer,0.0,6,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,0.0,7,RDA-KM,0.6945559834654139
+breast_cancer,0.0,7,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,0.0,7,Huber K-Means,0.6826899349326936
+breast_cancer,0.0,7,Student-t EM (diag),0.780019075563066
+breast_cancer,0.0,7,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,0.0,8,RDA-KM,0.6945559834654139
+breast_cancer,0.0,8,KMeans++ (10 restarts),0.6707206476880808
+breast_cancer,0.0,8,Huber K-Means,0.6826899349326936
+breast_cancer,0.0,8,Student-t EM (diag),0.780019075563066
+breast_cancer,0.0,8,Trimmed K-Means (oracle),0.6707206476880808
+breast_cancer,0.0,9,RDA-KM,0.6945559834654139
+breast_cancer,0.0,9,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,0.0,9,Huber K-Means,0.6826899349326936
+breast_cancer,0.0,9,Student-t EM (diag),0.780019075563066
+breast_cancer,0.0,9,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,0.1,0,RDA-KM,0.0
+breast_cancer,0.1,0,KMeans++ (10 restarts),0.0
+breast_cancer,0.1,0,Huber K-Means,0.6886115806681675
+breast_cancer,0.1,0,Student-t EM (diag),0.0
+breast_cancer,0.1,0,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.1,1,RDA-KM,0.0
+breast_cancer,0.1,1,KMeans++ (10 restarts),0.0
+breast_cancer,0.1,1,Huber K-Means,0.6709148411350531
+breast_cancer,0.1,1,Student-t EM (diag),0.0
+breast_cancer,0.1,1,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.1,2,RDA-KM,0.0
+breast_cancer,0.1,2,KMeans++ (10 restarts),0.0
+breast_cancer,0.1,2,Huber K-Means,0.0
+breast_cancer,0.1,2,Student-t EM (diag),0.0
+breast_cancer,0.1,2,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.1,3,RDA-KM,0.0
+breast_cancer,0.1,3,KMeans++ (10 restarts),0.0
+breast_cancer,0.1,3,Huber K-Means,0.0
+breast_cancer,0.1,3,Student-t EM (diag),0.0
+breast_cancer,0.1,3,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.1,4,RDA-KM,0.0
+breast_cancer,0.1,4,KMeans++ (10 restarts),0.0
+breast_cancer,0.1,4,Huber K-Means,0.0
+breast_cancer,0.1,4,Student-t EM (diag),0.0
+breast_cancer,0.1,4,Trimmed K-Means (oracle),0.7020303416728153
+breast_cancer,0.1,5,RDA-KM,0.6826899349326936
+breast_cancer,0.1,5,KMeans++ (10 restarts),0.0
+breast_cancer,0.1,5,Huber K-Means,0.6826899349326936
+breast_cancer,0.1,5,Student-t EM (diag),0.0
+breast_cancer,0.1,5,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.1,6,RDA-KM,0.0
+breast_cancer,0.1,6,KMeans++ (10 restarts),0.0
+breast_cancer,0.1,6,Huber K-Means,0.0
+breast_cancer,0.1,6,Student-t EM (diag),0.0
+breast_cancer,0.1,6,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,0.1,7,RDA-KM,0.0
+breast_cancer,0.1,7,KMeans++ (10 restarts),0.0
+breast_cancer,0.1,7,Huber K-Means,0.0
+breast_cancer,0.1,7,Student-t EM (diag),0.0
+breast_cancer,0.1,7,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.1,8,RDA-KM,0.0
+breast_cancer,0.1,8,KMeans++ (10 restarts),0.0
+breast_cancer,0.1,8,Huber K-Means,0.0
+breast_cancer,0.1,8,Student-t EM (diag),0.0
+breast_cancer,0.1,8,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,0.1,9,RDA-KM,0.6826899349326936
+breast_cancer,0.1,9,KMeans++ (10 restarts),0.0
+breast_cancer,0.1,9,Huber K-Means,0.6709148411350531
+breast_cancer,0.1,9,Student-t EM (diag),0.0
+breast_cancer,0.1,9,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.2,0,RDA-KM,0.0
+breast_cancer,0.2,0,KMeans++ (10 restarts),0.0
+breast_cancer,0.2,0,Huber K-Means,0.0
+breast_cancer,0.2,0,Student-t EM (diag),0.0
+breast_cancer,0.2,0,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.2,1,RDA-KM,0.0
+breast_cancer,0.2,1,KMeans++ (10 restarts),0.0
+breast_cancer,0.2,1,Huber K-Means,0.0
+breast_cancer,0.2,1,Student-t EM (diag),0.0
+breast_cancer,0.2,1,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.2,2,RDA-KM,0.0
+breast_cancer,0.2,2,KMeans++ (10 restarts),0.0
+breast_cancer,0.2,2,Huber K-Means,0.0
+breast_cancer,0.2,2,Student-t EM (diag),0.0
+breast_cancer,0.2,2,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.2,3,RDA-KM,0.0
+breast_cancer,0.2,3,KMeans++ (10 restarts),0.0
+breast_cancer,0.2,3,Huber K-Means,0.0
+breast_cancer,0.2,3,Student-t EM (diag),0.0
+breast_cancer,0.2,3,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,0.2,4,RDA-KM,0.0
+breast_cancer,0.2,4,KMeans++ (10 restarts),0.0
+breast_cancer,0.2,4,Huber K-Means,0.0
+breast_cancer,0.2,4,Student-t EM (diag),0.0
+breast_cancer,0.2,4,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.2,5,RDA-KM,0.0
+breast_cancer,0.2,5,KMeans++ (10 restarts),0.0
+breast_cancer,0.2,5,Huber K-Means,0.0
+breast_cancer,0.2,5,Student-t EM (diag),0.0
+breast_cancer,0.2,5,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,0.2,6,RDA-KM,0.0
+breast_cancer,0.2,6,KMeans++ (10 restarts),0.0
+breast_cancer,0.2,6,Huber K-Means,0.0
+breast_cancer,0.2,6,Student-t EM (diag),0.0
+breast_cancer,0.2,6,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,0.2,7,RDA-KM,0.0
+breast_cancer,0.2,7,KMeans++ (10 restarts),0.0
+breast_cancer,0.2,7,Huber K-Means,0.0
+breast_cancer,0.2,7,Student-t EM (diag),0.0
+breast_cancer,0.2,7,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,0.2,8,RDA-KM,0.0
+breast_cancer,0.2,8,KMeans++ (10 restarts),0.0
+breast_cancer,0.2,8,Huber K-Means,0.0
+breast_cancer,0.2,8,Student-t EM (diag),0.0
+breast_cancer,0.2,8,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,0.2,9,RDA-KM,0.0
+breast_cancer,0.2,9,KMeans++ (10 restarts),0.0
+breast_cancer,0.2,9,Huber K-Means,0.0
+breast_cancer,0.2,9,Student-t EM (diag),0.0
+breast_cancer,0.2,9,Trimmed K-Means (oracle),0.003344342074076207
+digits,0.0,0,RDA-KM,0.4379512758563313
+digits,0.0,0,KMeans++ (10 restarts),0.4679268850431874
+digits,0.0,0,Huber K-Means,0.5696909204862424
+digits,0.0,0,Student-t EM (diag),0.3549632738862506
+digits,0.0,0,Trimmed K-Means (oracle),0.4693434316419022
+digits,0.0,1,RDA-KM,0.44192699123741025
+digits,0.0,1,KMeans++ (10 restarts),0.46832029791870533
+digits,0.0,1,Huber K-Means,0.4413498083948874
+digits,0.0,1,Student-t EM (diag),0.41960952809044405
+digits,0.0,1,Trimmed K-Means (oracle),0.4812225956177636
+digits,0.0,2,RDA-KM,0.5721319009822324
+digits,0.0,2,KMeans++ (10 restarts),0.46746432782414266
+digits,0.0,2,Huber K-Means,0.5614668685131673
+digits,0.0,2,Student-t EM (diag),0.2972390393267294
+digits,0.0,2,Trimmed K-Means (oracle),0.46746432782414266
+digits,0.0,3,RDA-KM,0.41397733534130743
+digits,0.0,3,KMeans++ (10 restarts),0.5527026047048883
+digits,0.0,3,Huber K-Means,0.5651554206612829
+digits,0.0,3,Student-t EM (diag),0.27844575836830304
+digits,0.0,3,Trimmed K-Means (oracle),0.5527026047048883
+digits,0.0,4,RDA-KM,0.5349912613907156
+digits,0.0,4,KMeans++ (10 restarts),0.4688435957592498
+digits,0.0,4,Huber K-Means,0.5481634944218248
+digits,0.0,4,Student-t EM (diag),0.32998658316281165
+digits,0.0,4,Trimmed K-Means (oracle),0.5479906498049026
+digits,0.0,5,RDA-KM,0.4858397369183684
+digits,0.0,5,KMeans++ (10 restarts),0.5540769142975533
+digits,0.0,5,Huber K-Means,0.46318932792496265
+digits,0.0,5,Student-t EM (diag),0.2707865214588449
+digits,0.0,5,Trimmed K-Means (oracle),0.5540769142975533
+digits,0.0,6,RDA-KM,0.44347231671932485
+digits,0.0,6,KMeans++ (10 restarts),0.4644721131205114
+digits,0.0,6,Huber K-Means,0.46712514572090696
+digits,0.0,6,Student-t EM (diag),0.29159434153879704
+digits,0.0,6,Trimmed K-Means (oracle),0.4834642277625534
+digits,0.0,7,RDA-KM,0.4913196283450082
+digits,0.0,7,KMeans++ (10 restarts),0.46652411395331633
+digits,0.0,7,Huber K-Means,0.5417351260102085
+digits,0.0,7,Student-t EM (diag),0.34755614324624784
+digits,0.0,7,Trimmed K-Means (oracle),0.5313769618205864
+digits,0.0,8,RDA-KM,0.4858389180614725
+digits,0.0,8,KMeans++ (10 restarts),0.4688568464049891
+digits,0.0,8,Huber K-Means,0.5288568204782859
+digits,0.0,8,Student-t EM (diag),0.2949343238696061
+digits,0.0,8,Trimmed K-Means (oracle),0.4688568464049891
+digits,0.0,9,RDA-KM,0.5328628854665255
+digits,0.0,9,KMeans++ (10 restarts),0.571694211045554
+digits,0.0,9,Huber K-Means,0.49016159780514934
+digits,0.0,9,Student-t EM (diag),0.31291771387741096
+digits,0.0,9,Trimmed K-Means (oracle),0.5238742617574622
+digits,0.1,0,RDA-KM,0.20449100843274448
+digits,0.1,0,KMeans++ (10 restarts),-5.134682491889603e-06
+digits,0.1,0,Huber K-Means,0.21441254647886687
+digits,0.1,0,Student-t EM (diag),0.039213014324023486
+digits,0.1,0,Trimmed K-Means (oracle),0.11717243217535615
+digits,0.1,1,RDA-KM,0.12791070369952787
+digits,0.1,1,KMeans++ (10 restarts),0.0
+digits,0.1,1,Huber K-Means,0.12529444106048554
+digits,0.1,1,Student-t EM (diag),0.0019276340656799707
+digits,0.1,1,Trimmed K-Means (oracle),2.9822687096684775e-05
+digits,0.1,2,RDA-KM,0.22992822065546004
+digits,0.1,2,KMeans++ (10 restarts),0.10339411626522693
+digits,0.1,2,Huber K-Means,0.24658933896028887
+digits,0.1,2,Student-t EM (diag),0.16938963231359083
+digits,0.1,2,Trimmed K-Means (oracle),0.13816324626229018
+digits,0.1,3,RDA-KM,0.17534067063312897
+digits,0.1,3,KMeans++ (10 restarts),0.1386136674542038
+digits,0.1,3,Huber K-Means,0.16869410138110044
+digits,0.1,3,Student-t EM (diag),0.03131120322447206
+digits,0.1,3,Trimmed K-Means (oracle),2.7214071651037592e-05
+digits,0.1,4,RDA-KM,0.20411356640809222
+digits,0.1,4,KMeans++ (10 restarts),0.0
+digits,0.1,4,Huber K-Means,0.0
+digits,0.1,4,Student-t EM (diag),1.306850364819304e-05
+digits,0.1,4,Trimmed K-Means (oracle),2.7214071651037592e-05
+digits,0.1,5,RDA-KM,0.22992822065546004
+digits,0.1,5,KMeans++ (10 restarts),0.0
+digits,0.1,5,Huber K-Means,0.2382143136782545
+digits,0.1,5,Student-t EM (diag),0.04569764849942287
+digits,0.1,5,Trimmed K-Means (oracle),0.1363294967103303
+digits,0.1,6,RDA-KM,0.28302863238787346
+digits,0.1,6,KMeans++ (10 restarts),0.0
+digits,0.1,6,Huber K-Means,0.2875257904324905
+digits,0.1,6,Student-t EM (diag),0.001937710261450295
+digits,0.1,6,Trimmed K-Means (oracle),3.3412530342815865e-05
+digits,0.1,7,RDA-KM,0.12749980106556769
+digits,0.1,7,KMeans++ (10 restarts),0.13809281885868782
+digits,0.1,7,Huber K-Means,0.12622994401088053
+digits,0.1,7,Student-t EM (diag),0.03128550166946939
+digits,0.1,7,Trimmed K-Means (oracle),0.13962361446707638
+digits,0.1,8,RDA-KM,0.22992822065546004
+digits,0.1,8,KMeans++ (10 restarts),0.0
+digits,0.1,8,Huber K-Means,0.13811223366890735
+digits,0.1,8,Student-t EM (diag),0.006162422590635041
+digits,0.1,8,Trimmed K-Means (oracle),3.3412530342815865e-05
+digits,0.1,9,RDA-KM,0.21483691024684
+digits,0.1,9,KMeans++ (10 restarts),0.0
+digits,0.1,9,Huber K-Means,0.11164086786645491
+digits,0.1,9,Student-t EM (diag),0.0019361593458738272
+digits,0.1,9,Trimmed K-Means (oracle),2.7214071651037592e-05
+digits,0.2,0,RDA-KM,0.10590651172509129
+digits,0.2,0,KMeans++ (10 restarts),0.0
+digits,0.2,0,Huber K-Means,0.2435558097406672
+digits,0.2,0,Student-t EM (diag),0.0019553448241097374
+digits,0.2,0,Trimmed K-Means (oracle),8.264081911069996e-05
+digits,0.2,1,RDA-KM,0.11733642759493988
+digits,0.2,1,KMeans++ (10 restarts),0.0
+digits,0.2,1,Huber K-Means,0.1171085426038276
+digits,0.2,1,Student-t EM (diag),0.006260756363173657
+digits,0.2,1,Trimmed K-Means (oracle),0.10695928304454466
+digits,0.2,2,RDA-KM,0.0
+digits,0.2,2,KMeans++ (10 restarts),0.0
+digits,0.2,2,Huber K-Means,0.0
+digits,0.2,2,Student-t EM (diag),0.0018759220237370613
+digits,0.2,2,Trimmed K-Means (oracle),0.1067806741242191
+digits,0.2,3,RDA-KM,0.12751156867785476
+digits,0.2,3,KMeans++ (10 restarts),0.0
+digits,0.2,3,Huber K-Means,0.1281273669575086
+digits,0.2,3,Student-t EM (diag),0.001937710261450295
+digits,0.2,3,Trimmed K-Means (oracle),0.10690297896889063
+digits,0.2,4,RDA-KM,0.0
+digits,0.2,4,KMeans++ (10 restarts),0.0
+digits,0.2,4,Huber K-Means,0.0
+digits,0.2,4,Student-t EM (diag),0.001937710261450295
+digits,0.2,4,Trimmed K-Means (oracle),2.8387838352477288e-05
+digits,0.2,5,RDA-KM,0.24553954272350278
+digits,0.2,5,KMeans++ (10 restarts),0.0
+digits,0.2,5,Huber K-Means,0.23685383053504946
+digits,0.2,5,Student-t EM (diag),0.001955190124166801
+digits,0.2,5,Trimmed K-Means (oracle),9.100660431938973e-05
+digits,0.2,6,RDA-KM,0.12617312209158096
+digits,0.2,6,KMeans++ (10 restarts),0.0
+digits,0.2,6,Huber K-Means,0.0
+digits,0.2,6,Student-t EM (diag),0.0019276340656799707
+digits,0.2,6,Trimmed K-Means (oracle),0.11515736947049074
+digits,0.2,7,RDA-KM,0.24623519395777607
+digits,0.2,7,KMeans++ (10 restarts),0.0
+digits,0.2,7,Huber K-Means,0.22870625848870588
+digits,0.2,7,Student-t EM (diag),0.0019089203679973521
+digits,0.2,7,Trimmed K-Means (oracle),0.1067806741242191
+digits,0.2,8,RDA-KM,0.0
+digits,0.2,8,KMeans++ (10 restarts),0.0
+digits,0.2,8,Huber K-Means,0.12746369934094198
+digits,0.2,8,Student-t EM (diag),0.0019089203679973521
+digits,0.2,8,Trimmed K-Means (oracle),0.1067806741242191
+digits,0.2,9,RDA-KM,0.12791305927791252
+digits,0.2,9,KMeans++ (10 restarts),0.0
+digits,0.2,9,Huber K-Means,0.12748408441635212
+digits,0.2,9,Student-t EM (diag),0.0019276340656799707
+digits,0.2,9,Trimmed K-Means (oracle),3.194615765807569e-05

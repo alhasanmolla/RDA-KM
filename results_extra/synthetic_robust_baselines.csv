@@ -1,0 +1,25 @@
+index,scenario,contamination,method,mean,std
+0,heavy_tail_noise,0.0,Huber K-Means,1.0,0.0
+1,heavy_tail_noise,0.0,RDA-KM,1.0,0.0
+2,heavy_tail_noise,0.0,Student-t EM (diag),0.9328775762311541,0.14247712326017412
+3,heavy_tail_noise,0.1,Huber K-Means,0.9212767403702721,0.17348904706484028
+4,heavy_tail_noise,0.1,RDA-KM,0.91393589656495,0.13857693400328197
+5,heavy_tail_noise,0.1,Student-t EM (diag),0.641443423574635,0.18348777620667778
+6,heavy_tail_noise,0.2,Huber K-Means,0.727270712111425,0.1680479261426458
+7,heavy_tail_noise,0.2,RDA-KM,0.7341197852552904,0.20550135955486276
+8,heavy_tail_noise,0.2,Student-t EM (diag),0.2805809126492907,0.24825187053423425
+9,heavy_tail_noise,0.3,Huber K-Means,0.6052990986062676,0.11188100780829663
+10,heavy_tail_noise,0.3,RDA-KM,0.6768939855679967,0.15148413547040737
+11,heavy_tail_noise,0.3,Student-t EM (diag),0.25338904471423296,0.28261881872153743
+12,structured_noise,0.0,Huber K-Means,1.0,0.0
+13,structured_noise,0.0,RDA-KM,1.0,0.0
+14,structured_noise,0.0,Student-t EM (diag),0.9328775762311541,0.14247712326017412
+15,structured_noise,0.1,Huber K-Means,1.0,0.0
+16,structured_noise,0.1,RDA-KM,1.0,0.0
+17,structured_noise,0.1,Student-t EM (diag),0.889458247974089,0.14370528585474804
+18,structured_noise,0.2,Huber K-Means,1.0,0.0
+19,structured_noise,0.2,RDA-KM,0.9997033732640995,0.0009380161003468862
+20,structured_noise,0.2,Student-t EM (diag),0.8068409411139245,0.13857837719924554
+21,structured_noise,0.3,Huber K-Means,0.9997033732640995,0.0009380161003468505
+22,structured_noise,0.3,RDA-KM,0.9997033732640995,0.0009380161003468735
+23,structured_noise,0.3,Student-t EM (diag),0.7125746299059801,0.0849395537668581

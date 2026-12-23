@@ -1,0 +1,57 @@
+{
+  "project": "RDA-KM stress-test benchmark",
+  "n_inliers": 900,
+  "n_features": 10,
+  "high_dimensional_features": 50,
+  "n_clusters": 4,
+  "scenarios": [
+    "overlap",
+    "unequal_size",
+    "anisotropic",
+    "high_dimensional",
+    "minority_cluster",
+    "heavy_tail_noise",
+    "structured_noise"
+  ],
+  "contamination_levels": [
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "q": 0.8,
+  "gamma": 1.0,
+  "alpha": 0.85,
+  "kappa": 1.5,
+  "inner_iters": 3,
+  "max_hard_iters": 100,
+  "tol": 1e-05,
+  "n_init": 10,
+  "baseline_max_iter": 200,
+  "gmm_max_iter": 150,
+  "trimmed_max_iter": 100,
+  "methods": [
+    "RDA-KM",
+    "KMeans++ (1 restart)",
+    "KMeans++ (10 restarts)",
+    "GMM-diag",
+    "Trimmed K-Means (oracle)"
+  ],
+  "analysis": {
+    "bootstrap_replicates": 10000,
+    "confidence_level": 0.95,
+    "reference_method": "KMeans++ (10 restarts)"
+  }
+}

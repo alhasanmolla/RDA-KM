@@ -1,0 +1,73 @@
+@page {
+  size: letter;
+  margin: 0.75in;
+}
+body {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 10.5pt;
+  line-height: 1.38;
+  color: #111;
+  max-width: 7.0in;
+  margin: 0 auto;
+}
+h1.title {
+  font-size: 16pt;
+  text-align: center;
+  margin-bottom: 0.3em;
+}
+p.author {
+  text-align: center;
+  font-size: 10.5pt;
+  margin-top: 0;
+  margin-bottom: 1em;
+}
+div.abstract {
+  margin: 0.8em 1.2em 1.2em 1.2em;
+  font-size: 9.5pt;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  padding: 0.6em 0;
+}
+h1, h2, h3 {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  margin-top: 1.1em;
+  margin-bottom: 0.35em;
+  page-break-after: avoid;
+}
+h1 { font-size: 12.5pt; border-bottom: 0.5pt solid #888; padding-bottom: 2px; }
+h2 { font-size: 11pt; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.8em 0;
+  font-size: 9pt;
+  page-break-inside: avoid;
+}
+thead th {
+  border-top: 1.5pt solid #111;
+  border-bottom: 1pt solid #111;
+  padding: 4px 6px;
+  text-align: left;
+}
+tbody td {
+  padding: 3px 6px;
+  border-bottom: 0.4pt solid #ddd;
+}
+tbody tr:last-child td {
+  border-bottom: 1.5pt solid #111;
+}
+figure {
+  text-align: center;
+  margin: 1em 0;
+  page-break-inside: avoid;
+}
+figure img {
+  max-width: 92%;
+  height: auto;
+}
+figcaption {
+  font-size: 9pt;
+  color: #333;
+  margin-top: 4px;
+}
+

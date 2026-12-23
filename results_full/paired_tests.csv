@@ -1,0 +1,117 @@
+comparison,method,reference,scenario,requested_contamination,n_pairs,mean_ari_difference,median_ari_difference,ci95_low,ci95_high,wins,ties,losses,p_value,p_holm
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),anisotropic,0.0,10,0.012225330742710771,0.013147843387250946,0.00585474952712405,0.018853339517923947,9,0,1,0.005859375,0.556640625
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),anisotropic,0.1,10,-0.26998263236692355,-0.27729636114091705,-0.2769399320681493,-0.26221007581586836,0,0,10,0.001953125,0.21875
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),anisotropic,0.2,10,-0.2469123426696993,-0.27669952206068793,-0.2788360271193919,-0.1891091616554458,1,0,9,0.00390625,0.3828125
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),anisotropic,0.3,10,-0.2730137991518343,-0.27988694658404145,-0.2810162414375743,-0.2643436757759268,0,0,10,0.001953125,0.21875
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),heavy_tail_noise,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),heavy_tail_noise,0.1,10,-0.08590355740233765,0.0,-0.21424662483655502,0.03509866622655758,2,4,4,0.1875,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),heavy_tail_noise,0.2,10,-0.22098669852087932,-0.2137136082714396,-0.34943715177725343,-0.09251413526998149,1,3,6,0.03125,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),heavy_tail_noise,0.3,10,-0.27805440195447134,-0.49916267541201803,-0.4492472428667571,-0.10686122704380925,1,3,6,0.03125,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),high_dimensional,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),high_dimensional,0.1,10,-0.33959920830393475,-0.2863969417011787,-0.42418933400917813,-0.2885696503493154,0,0,10,0.001953125,0.21875
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),high_dimensional,0.2,10,-0.6067588261478771,-0.7055761792712897,-0.7408995089601568,-0.4743128672205067,0,0,10,0.001953125,0.21875
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),high_dimensional,0.3,10,-0.7565114873000178,-0.7136030582988213,-0.8847158338229022,-0.6277267722052036,0,0,10,0.001953125,0.21875
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),minority_cluster,0.0,10,0.03888661461578049,0.016634851756709312,-0.10572534814876242,0.18056134479832733,9,0,1,0.501953125,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),minority_cluster,0.1,10,0.001440600823631777,-0.004007026634875788,-0.0062221772659851685,0.01291225984352557,3,0,7,0.953125,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),minority_cluster,0.2,10,-0.03631977847797483,-0.004252897725102178,-0.06801461492298404,-0.006992379029704517,4,0,6,0.099609375,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),minority_cluster,0.3,10,-0.09360271220621691,-0.0957932712440186,-0.10487937987632642,-0.08142364716970928,0,0,10,0.001953125,0.21875
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),overlap,0.0,10,0.008152769252791828,0.010020524018545696,-0.005003885611269582,0.020476242250423455,7,0,3,0.259765625,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),overlap,0.1,10,-0.0709352977171282,-0.0662513205457291,-0.1015944223632562,-0.040302282633980294,1,0,9,0.00390625,0.3828125
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),overlap,0.2,10,-0.09013767173943749,-0.09304805589897351,-0.1272178090963148,-0.05357735264509917,0,0,10,0.001953125,0.21875
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),overlap,0.3,10,-0.1539869606530295,-0.1597328943608739,-0.1718765916138809,-0.13106537718848027,0,0,10,0.001953125,0.21875
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),structured_noise,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),structured_noise,0.1,10,-0.006485690811852529,-0.004442765225833367,-0.010599694899035794,-0.0029596257139526292,0,2,8,0.0078125,0.734375
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),structured_noise,0.2,10,-0.02491624860124634,-0.022108157853670374,-0.028632848499406532,-0.02149596353046998,0,0,10,0.001953125,0.21875
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),structured_noise,0.3,10,-0.26750425588437615,-0.2863969417011787,-0.2928844981971608,-0.22037846118502197,0,0,10,0.001953125,0.21875
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),unequal_size,0.0,10,-0.03172782864118934,0.0,-0.09518348592356801,0.0,0,9,1,1.0,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),unequal_size,0.1,10,-0.012777554117574441,-0.0011646523395609787,-0.022092959442768168,-0.003508405560627392,0,4,6,0.03125,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),unequal_size,0.2,10,-0.012870616529627399,-0.0011646523395609787,-0.022186021854821124,-0.0036482736164866305,0,3,7,0.015625,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),unequal_size,0.3,10,-0.01305828213509792,-0.00046531206026478866,-0.022887892874056837,-0.003322280736521477,0,5,5,0.0625,1.0
+GMM-diag - KMeans++ (10 restarts),GMM-diag,KMeans++ (10 restarts),ALL_SCENARIOS,,280,-0.13683359056777897,-0.031361559124155614,-0.16289718341024723,-0.11204445494316066,38,63,179,3.9671302146308993e-26,1.5868520858523597e-25
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),anisotropic,0.0,10,-0.0002896291706714571,0.0,-0.0011634597327191854,0.0005801310853356556,1,7,2,0.75,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),anisotropic,0.1,10,-0.18291913375101973,-0.268408864937947,-0.27385576020643837,-0.08701271662045436,1,3,6,0.03125,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),anisotropic,0.2,10,-0.2249453922997676,-0.27899766734841613,-0.28275502647367845,-0.1418510808261863,0,2,8,0.0078125,0.734375
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),anisotropic,0.3,10,-0.2389606368179132,-0.27581918190388083,-0.3169179256266887,-0.1554536436884436,1,1,8,0.0078125,0.734375
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),heavy_tail_noise,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),heavy_tail_noise,0.1,10,-0.007775906579411324,0.0,-0.14377855454937497,0.12808172046585592,3,3,4,0.734375,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),heavy_tail_noise,0.2,10,-0.008352424360187788,0.0,-0.10175745460453087,0.08461976845973476,2,5,3,0.6875,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),heavy_tail_noise,0.3,10,0.08418446605259085,0.0,0.021298850364795757,0.14779431788433867,4,6,0,0.125,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),high_dimensional,0.0,10,-0.03582349363478114,0.0,-0.10747048090434344,0.0,0,9,1,1.0,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),high_dimensional,0.1,10,-0.17204925395781628,-0.2849138080216761,-0.2580407044939459,-0.0859190825103536,0,4,6,0.03125,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),high_dimensional,0.2,10,-0.36521841143091816,-0.2863969417011787,-0.5152669669866012,-0.21000506556891843,0,2,8,0.0078125,0.734375
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),high_dimensional,0.3,10,-0.4489144045324858,-0.3333078689681633,-0.6742122186279739,-0.23402158763287653,0,2,8,0.0078125,0.734375
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),minority_cluster,0.0,10,-0.1426489677089675,-0.0039019135132289384,-0.26895607538802474,-0.032581405707706027,2,3,5,0.0625,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),minority_cluster,0.1,10,-0.12767960825906138,-0.0073571921496948245,-0.25643557487708807,-0.006698754267390158,1,3,6,0.09375,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),minority_cluster,0.2,10,-0.175778284721228,-0.010370299255311244,-0.3170429749142346,-0.045602659034445575,3,0,7,0.0625,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),minority_cluster,0.3,10,0.005448851691617041,0.0013365450551071079,-0.00027340231771372236,0.013113590408467364,5,2,3,0.171875,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),overlap,0.0,10,0.00423000649567119,0.0,-0.004910760721342077,0.015337966489284992,3,3,4,0.515625,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),overlap,0.1,10,-0.006731649393938046,-0.003414469425757835,-0.014470295268584807,0.0007751129243410911,3,1,6,0.15625,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),overlap,0.2,10,-0.0018615674395652065,0.001057972431941806,-0.016628498062397794,0.01366168900497594,5,1,4,0.83203125,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),overlap,0.3,10,-0.03403196158758622,-0.019248224206307438,-0.06850369058548778,-0.003591052899327843,3,0,7,0.091796875,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),structured_noise,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),structured_noise,0.1,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),structured_noise,0.2,10,0.0002966267359005181,0.0,0.0,0.0008898802077015544,1,9,0,1.0,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),structured_noise,0.3,10,-0.02968289745260815,0.0,-0.0884554388860234,0.0,0,8,2,0.5,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),unequal_size,0.0,10,-0.11162078858873707,0.0,-0.22451593971103362,0.0,0,7,3,0.25,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),unequal_size,0.1,10,-0.11195084071968595,0.0,-0.22103150514276235,-0.009615490633961166,0,6,4,0.125,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),unequal_size,0.2,10,-0.06421823077856978,0.0,-0.17217437380685408,-0.0034707201624857966,0,6,4,0.125,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),unequal_size,0.3,10,-0.013523694089586669,0.0,-0.023807961573392846,-0.0034059026530665394,0,6,4,0.125,1.0
+KMeans++ (1 restart) - KMeans++ (10 restarts),KMeans++ (1 restart),KMeans++ (10 restarts),ALL_SCENARIOS,,280,-0.08610061522495453,0.0,-0.10783394050204975,-0.0648661990091843,38,129,113,5.43391363481828e-12,1.630174090445484e-11
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),anisotropic,0.0,10,-0.03627334060570644,0.0,-0.11026526556514185,0.001163551183998457,2,7,1,1.0,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),anisotropic,0.1,10,-0.12293428311272261,-0.0029200524092545255,-0.2192610899155599,-0.02919198570805677,2,2,6,0.0625,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),anisotropic,0.2,10,-0.06084420872307972,0.0,-0.14802629789332838,0.0002870529803787436,3,3,4,0.1875,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),anisotropic,0.3,10,-0.1628273423670207,-0.2508131380661144,-0.24487454797936187,-0.07935484545989871,2,1,7,0.02734375,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),heavy_tail_noise,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),heavy_tail_noise,0.1,10,0.12880682508933794,0.2504178272980502,-0.035690496126047175,0.2722953377893201,6,2,2,0.2265625,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),heavy_tail_noise,0.2,10,0.170746736913087,0.2115405135091799,0.028473583627197697,0.3268975223800872,6,2,2,0.078125,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),heavy_tail_noise,0.3,10,0.22764607470448697,0.21153160586902292,0.10605718249029839,0.3705117072889476,7,3,0,0.015625,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),high_dimensional,0.0,10,-0.03712488887188674,0.0,-0.11137466661566023,0.0,0,9,1,1.0,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),high_dimensional,0.1,10,-0.25113520833585734,-0.2863969417011787,-0.3305177894497989,-0.1654337996491205,0,2,8,0.0078125,0.734375
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),high_dimensional,0.2,10,-0.5401584015034988,-0.5052565035979847,-0.620101188553409,-0.4560454068121678,0,0,10,0.001953125,0.21875
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),high_dimensional,0.3,10,-0.24410164072446577,-0.28821041544274456,-0.3616941378913495,-0.09739031242656213,1,1,8,0.0234375,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),minority_cluster,0.0,10,-0.26362672523006203,-0.3273760253548008,-0.38806466968934383,-0.1319704624529747,1,1,8,0.01171875,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),minority_cluster,0.1,10,-0.13541645045531112,-0.003593671909220386,-0.27110728293068936,-0.0389748459776766,2,2,6,0.078125,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),minority_cluster,0.2,10,-0.04343746492174748,0.0020076171723734104,-0.14009191335865315,0.0068561303407936435,5,3,2,0.984375,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),minority_cluster,0.3,10,-0.03409255392831258,0.004329340474104215,-0.12894092699148302,0.018276358168351194,8,0,2,0.998046875,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),overlap,0.0,10,0.012949607755451148,0.018903369988598498,-0.0005502616577289837,0.025594218943847065,7,0,3,0.103515625,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),overlap,0.1,10,-0.0020163146539783267,-0.002385138193497463,-0.010500058365999305,0.006087847325935483,5,0,5,0.650390625,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),overlap,0.2,10,0.014754173867780922,0.021186857765909103,-0.0006649735431690017,0.02843685087611676,7,0,3,0.095703125,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),overlap,0.3,10,0.017140293300052768,0.012712366284804849,0.0042284623948290615,0.030260816033528985,9,0,1,0.0390625,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),structured_noise,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),structured_noise,0.1,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),structured_noise,0.2,10,0.0,0.0,-0.0008898802077015544,0.0008898802077015544,1,8,1,1.0,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),structured_noise,0.3,10,0.000590605036405567,0.0,-0.0008898802077015544,0.0026616953169182555,1,8,1,1.0,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),unequal_size,0.0,10,-0.15440227402481427,0.0,-0.27062429410578165,-0.038723443906132714,0,6,4,0.125,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),unequal_size,0.1,10,-0.09213069820030217,-0.040068838030483,-0.1969500023025143,-0.01647867314689102,0,4,6,0.03125,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),unequal_size,0.2,10,-0.08043512030288368,0.0,-0.19112951371729575,0.0,0,7,3,0.25,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),unequal_size,0.3,10,-0.017403745271742065,-0.01602581772326861,-0.028007213709661673,-0.0068640461506432,0,5,5,0.0625,1.0
+RDA-KM - KMeans++ (10 restarts),RDA-KM,KMeans++ (10 restarts),ALL_SCENARIOS,,280,-0.06091879802024247,0.0,-0.08464933413337465,-0.037559563014281414,75,106,99,0.0028479760175668485,0.0028479760175668485
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),anisotropic,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),anisotropic,0.1,10,-0.0014587404140918748,-0.0014763435212625797,-0.002624451759748127,-0.0001463010150803784,1,2,7,0.0625,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),anisotropic,0.2,10,-0.0004693828575537684,0.0,-0.0027633943622408317,0.0016727723500916058,4,2,4,0.65625,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),anisotropic,0.3,10,-0.0016299574243116455,-0.0014542907925170767,-0.0038202627231518596,0.00022612146574344782,3,0,7,0.125,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),heavy_tail_noise,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),heavy_tail_noise,0.1,10,0.015878409897197066,-0.004844348592847214,-0.0703305056217058,0.10842892303785653,2,0,8,1.0,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),heavy_tail_noise,0.2,10,0.030720514744285877,-0.009131656068971816,-0.014759879563303532,0.09493685544870731,3,0,7,0.498046875,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),heavy_tail_noise,0.3,10,0.16854171258161826,0.19901905628111033,0.05298164149735284,0.29680572904701774,7,0,3,0.029296875,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),high_dimensional,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),high_dimensional,0.1,10,0.0002966267359005181,0.0,0.0,0.0008898802077015544,1,9,0,1.0,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),high_dimensional,0.2,10,-0.0862446726010587,-0.00017987624845033912,-0.17238141945304722,-0.00017987624845033912,0,5,5,0.0625,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),high_dimensional,0.3,10,-0.08689783401352044,-0.0003632170846924465,-0.1741571426481904,-0.0004364984335210511,1,1,8,0.12890625,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),minority_cluster,0.0,10,-0.01605619154048381,0.0,-0.04708432142750938,7.489584611120037e-06,1,7,2,0.5,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),minority_cluster,0.1,10,-0.10001815838651595,-0.014406152575291709,-0.23752664064220405,-0.006257329481609881,0,1,9,0.00390625,0.3828125
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),minority_cluster,0.2,10,-0.18457856541653775,-0.009208761596510073,-0.3247709426000965,-0.045484124013741196,4,0,6,0.068359375,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),minority_cluster,0.3,10,-0.08322997037311174,0.008073794631024367,-0.2153195401779996,0.009585031558268411,7,0,3,0.48828125,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),overlap,0.0,10,-0.0003103821110126581,0.0,-0.003910530824636179,0.003389497972338412,2,5,3,0.9375,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),overlap,0.1,10,0.0010835822009157448,0.0017182748976546924,-0.008656390282070162,0.009360511032071259,6,0,4,0.81640625,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),overlap,0.2,10,0.010552195518718343,0.008896991743583799,-0.0048291721113706935,0.026078938655677873,6,0,4,0.228515625,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),overlap,0.3,10,-0.0013212226642646291,-0.0021270669337201953,-0.017180029988210565,0.015429873033706052,4,0,6,0.892578125,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),structured_noise,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),structured_noise,0.1,10,-0.04883073451319762,-0.04770378812208387,-0.055873065349494634,-0.04276982251021151,0,0,10,0.001953125,0.21875
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),structured_noise,0.2,10,-0.16755396989928245,-0.17016895136839327,-0.17484438584466752,-0.1599830434184185,0,0,10,0.001953125,0.21875
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),structured_noise,0.3,10,-0.3304356668612509,-0.3319885631125499,-0.33814722508114575,-0.3231134806457389,0,0,10,0.001953125,0.21875
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),unequal_size,0.0,10,0.0,0.0,0.0,0.0,0,10,0,1.0,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),unequal_size,0.1,10,-0.00011647608661078391,0.0,-0.0003494282598323517,0.0,0,9,1,1.0,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),unequal_size,0.2,10,-0.003226322004250681,0.0,-0.009446013839530476,0.0,0,8,2,0.5,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),unequal_size,0.3,10,-0.00011647608661078391,0.0,-0.0003494282598323517,0.0,0,9,1,1.0,1.0
+Trimmed K-Means (oracle) - KMeans++ (10 restarts),Trimmed K-Means (oracle),KMeans++ (10 restarts),ALL_SCENARIOS,,280,-0.031622202913393946,0.0,-0.046257707841149284,-0.017560429325186862,52,108,120,9.223132600842147e-08,1.8446265201684294e-07

@@ -1,0 +1,13 @@
+RDA-KM STRESS-TEST ANALYSIS NOTES
+================================
+Successful method fits: 1400
+Failed method fits: 0
+Paired-test reference: KMeans++ (10 restarts)
+Primary metric: inlier_ari (outliers excluded from clustering-quality calculation).
+Secondary metrics: inlier_nmi, full-data ARI/NMI, centroid RMSE and runtime.
+Trimmed K-Means is oracle-informed: it is given the true synthetic contamination fraction.
+RDA-KM does not explicitly reject points; its sample weights are influence weights, not outlier labels.
+The exact sign-flip paired test is used for small seed groups; larger pooled comparisons use Wilcoxon.
+Holm correction is applied across all method × scenario × contamination paired tests (pooled overall rows are adjusted separately).
+Synthetic results are controlled stress-test evidence, not proof of real-world superiority.
+Do not claim a benchmark win unless effect sizes, confidence intervals, corrected p-values and runtime all support it.

@@ -1,0 +1,451 @@
+dataset,n_inliers,n_features,n_clusters,contamination,seed,method,inlier_ari
+iris,150,4,3,0.0,0,RDA-KM,0.432804702527474
+iris,150,4,3,0.0,0,KMeans++ (1 restart),0.6201351808870379
+iris,150,4,3,0.0,0,KMeans++ (10 restarts),0.6201351808870379
+iris,150,4,3,0.0,0,GMM-diag,0.7445264308738749
+iris,150,4,3,0.0,0,Trimmed K-Means (oracle),0.6201351808870379
+iris,150,4,3,0.0,1,RDA-KM,0.432804702527474
+iris,150,4,3,0.0,1,KMeans++ (1 restart),0.645147003482001
+iris,150,4,3,0.0,1,KMeans++ (10 restarts),0.6201351808870379
+iris,150,4,3,0.0,1,GMM-diag,0.818005634903832
+iris,150,4,3,0.0,1,Trimmed K-Means (oracle),0.6201351808870379
+iris,150,4,3,0.0,2,RDA-KM,0.6100728505285608
+iris,150,4,3,0.0,2,KMeans++ (1 restart),0.6410058621782706
+iris,150,4,3,0.0,2,KMeans++ (10 restarts),0.6201351808870379
+iris,150,4,3,0.0,2,GMM-diag,0.833982948121967
+iris,150,4,3,0.0,2,Trimmed K-Means (oracle),0.6201351808870379
+iris,150,4,3,0.0,3,RDA-KM,0.6100728505285608
+iris,150,4,3,0.0,3,KMeans++ (1 restart),0.6201351808870379
+iris,150,4,3,0.0,3,KMeans++ (10 restarts),0.6201351808870379
+iris,150,4,3,0.0,3,GMM-diag,0.7445264308738749
+iris,150,4,3,0.0,3,Trimmed K-Means (oracle),0.6201351808870379
+iris,150,4,3,0.0,4,RDA-KM,0.6100728505285608
+iris,150,4,3,0.0,4,KMeans++ (1 restart),0.645147003482001
+iris,150,4,3,0.0,4,KMeans++ (10 restarts),0.6100728505285608
+iris,150,4,3,0.0,4,GMM-diag,0.818005634903832
+iris,150,4,3,0.0,4,Trimmed K-Means (oracle),0.5923326221845838
+iris,150,4,3,0.0,5,RDA-KM,0.6410058621782706
+iris,150,4,3,0.0,5,KMeans++ (1 restart),0.645147003482001
+iris,150,4,3,0.0,5,KMeans++ (10 restarts),0.6201351808870379
+iris,150,4,3,0.0,5,GMM-diag,0.818005634903832
+iris,150,4,3,0.0,5,Trimmed K-Means (oracle),0.5923326221845838
+iris,150,4,3,0.0,6,RDA-KM,0.6100728505285608
+iris,150,4,3,0.0,6,KMeans++ (1 restart),0.5923326221845838
+iris,150,4,3,0.0,6,KMeans++ (10 restarts),0.5923326221845838
+iris,150,4,3,0.0,6,GMM-diag,0.818005634903832
+iris,150,4,3,0.0,6,Trimmed K-Means (oracle),0.5923326221845838
+iris,150,4,3,0.0,7,RDA-KM,0.6100728505285608
+iris,150,4,3,0.0,7,KMeans++ (1 restart),0.645147003482001
+iris,150,4,3,0.0,7,KMeans++ (10 restarts),0.6201351808870379
+iris,150,4,3,0.0,7,GMM-diag,0.818005634903832
+iris,150,4,3,0.0,7,Trimmed K-Means (oracle),0.6201351808870379
+iris,150,4,3,0.0,8,RDA-KM,0.6100728505285608
+iris,150,4,3,0.0,8,KMeans++ (1 restart),0.5923326221845838
+iris,150,4,3,0.0,8,KMeans++ (10 restarts),0.6201351808870379
+iris,150,4,3,0.0,8,GMM-diag,0.818005634903832
+iris,150,4,3,0.0,8,Trimmed K-Means (oracle),0.5923326221845838
+iris,150,4,3,0.0,9,RDA-KM,0.6100728505285608
+iris,150,4,3,0.0,9,KMeans++ (1 restart),0.432804702527474
+iris,150,4,3,0.0,9,KMeans++ (10 restarts),0.6201351808870379
+iris,150,4,3,0.0,9,GMM-diag,0.8511690525435782
+iris,150,4,3,0.0,9,Trimmed K-Means (oracle),0.6201351808870379
+iris,150,4,3,0.1,0,RDA-KM,0.5681159420289855
+iris,150,4,3,0.1,0,KMeans++ (1 restart),0.0
+iris,150,4,3,0.1,0,KMeans++ (10 restarts),0.5681159420289855
+iris,150,4,3,0.1,0,GMM-diag,0.0
+iris,150,4,3,0.1,0,Trimmed K-Means (oracle),0.5657466140922338
+iris,150,4,3,0.1,1,RDA-KM,0.5681159420289855
+iris,150,4,3,0.1,1,KMeans++ (1 restart),0.5399218294207123
+iris,150,4,3,0.1,1,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.1,1,GMM-diag,0.0
+iris,150,4,3,0.1,1,Trimmed K-Means (oracle),0.5657466140922338
+iris,150,4,3,0.1,2,RDA-KM,0.5681159420289855
+iris,150,4,3,0.1,2,KMeans++ (1 restart),0.5681159420289855
+iris,150,4,3,0.1,2,KMeans++ (10 restarts),0.5681159420289855
+iris,150,4,3,0.1,2,GMM-diag,0.5093211595268046
+iris,150,4,3,0.1,2,Trimmed K-Means (oracle),0.5657466140922338
+iris,150,4,3,0.1,3,RDA-KM,0.5681159420289855
+iris,150,4,3,0.1,3,KMeans++ (1 restart),0.5681159420289855
+iris,150,4,3,0.1,3,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.1,3,GMM-diag,0.5437515388376617
+iris,150,4,3,0.1,3,Trimmed K-Means (oracle),0.5657466140922338
+iris,150,4,3,0.1,4,RDA-KM,0.0
+iris,150,4,3,0.1,4,KMeans++ (1 restart),0.0
+iris,150,4,3,0.1,4,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.1,4,GMM-diag,0.0
+iris,150,4,3,0.1,4,Trimmed K-Means (oracle),0.00036284338590934
+iris,150,4,3,0.1,5,RDA-KM,0.5681159420289855
+iris,150,4,3,0.1,5,KMeans++ (1 restart),0.5681159420289855
+iris,150,4,3,0.1,5,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.1,5,GMM-diag,0.4888592369677441
+iris,150,4,3,0.1,5,Trimmed K-Means (oracle),0.00036284338590934
+iris,150,4,3,0.1,6,RDA-KM,0.5681159420289855
+iris,150,4,3,0.1,6,KMeans++ (1 restart),0.5681159420289855
+iris,150,4,3,0.1,6,KMeans++ (10 restarts),0.5681159420289855
+iris,150,4,3,0.1,6,GMM-diag,0.5681159420289855
+iris,150,4,3,0.1,6,Trimmed K-Means (oracle),0.5987784988501511
+iris,150,4,3,0.1,7,RDA-KM,0.6201351808870379
+iris,150,4,3,0.1,7,KMeans++ (1 restart),0.0
+iris,150,4,3,0.1,7,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.1,7,GMM-diag,0.0
+iris,150,4,3,0.1,7,Trimmed K-Means (oracle),0.5637510205230709
+iris,150,4,3,0.1,8,RDA-KM,0.5681159420289855
+iris,150,4,3,0.1,8,KMeans++ (1 restart),0.0
+iris,150,4,3,0.1,8,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.1,8,GMM-diag,0.0
+iris,150,4,3,0.1,8,Trimmed K-Means (oracle),0.00036284338590934
+iris,150,4,3,0.1,9,RDA-KM,0.6100728505285608
+iris,150,4,3,0.1,9,KMeans++ (1 restart),0.5681159420289855
+iris,150,4,3,0.1,9,KMeans++ (10 restarts),0.5681159420289855
+iris,150,4,3,0.1,9,GMM-diag,0.5093211595268046
+iris,150,4,3,0.1,9,Trimmed K-Means (oracle),0.5657466140922338
+iris,150,4,3,0.2,0,RDA-KM,0.5681159420289855
+iris,150,4,3,0.2,0,KMeans++ (1 restart),0.0
+iris,150,4,3,0.2,0,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.2,0,GMM-diag,0.0
+iris,150,4,3,0.2,0,Trimmed K-Means (oracle),7.3058760247632665e-06
+iris,150,4,3,0.2,1,RDA-KM,0.0
+iris,150,4,3,0.2,1,KMeans++ (1 restart),0.0
+iris,150,4,3,0.2,1,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.2,1,GMM-diag,0.0
+iris,150,4,3,0.2,1,Trimmed K-Means (oracle),7.3058760247632665e-06
+iris,150,4,3,0.2,2,RDA-KM,0.5681159420289855
+iris,150,4,3,0.2,2,KMeans++ (1 restart),0.5681159420289855
+iris,150,4,3,0.2,2,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.2,2,GMM-diag,0.0
+iris,150,4,3,0.2,2,Trimmed K-Means (oracle),0.5923326221845838
+iris,150,4,3,0.2,3,RDA-KM,0.5681159420289855
+iris,150,4,3,0.2,3,KMeans++ (1 restart),0.0
+iris,150,4,3,0.2,3,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.2,3,GMM-diag,0.0
+iris,150,4,3,0.2,3,Trimmed K-Means (oracle),0.5637510205230709
+iris,150,4,3,0.2,4,RDA-KM,0.0
+iris,150,4,3,0.2,4,KMeans++ (1 restart),0.5681159420289855
+iris,150,4,3,0.2,4,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.2,4,GMM-diag,0.5681159420289855
+iris,150,4,3,0.2,4,Trimmed K-Means (oracle),7.3058760247632665e-06
+iris,150,4,3,0.2,5,RDA-KM,0.5681159420289855
+iris,150,4,3,0.2,5,KMeans++ (1 restart),0.5681159420289855
+iris,150,4,3,0.2,5,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.2,5,GMM-diag,0.0
+iris,150,4,3,0.2,5,Trimmed K-Means (oracle),0.5987784988501511
+iris,150,4,3,0.2,6,RDA-KM,0.5681159420289855
+iris,150,4,3,0.2,6,KMeans++ (1 restart),0.5681159420289855
+iris,150,4,3,0.2,6,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.2,6,GMM-diag,0.5681159420289855
+iris,150,4,3,0.2,6,Trimmed K-Means (oracle),0.5987784988501511
+iris,150,4,3,0.2,7,RDA-KM,0.5681159420289855
+iris,150,4,3,0.2,7,KMeans++ (1 restart),0.5681159420289855
+iris,150,4,3,0.2,7,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.2,7,GMM-diag,0.0
+iris,150,4,3,0.2,7,Trimmed K-Means (oracle),0.5637510205230709
+iris,150,4,3,0.2,8,RDA-KM,0.5681159420289855
+iris,150,4,3,0.2,8,KMeans++ (1 restart),0.0
+iris,150,4,3,0.2,8,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.2,8,GMM-diag,0.0
+iris,150,4,3,0.2,8,Trimmed K-Means (oracle),0.5637510205230709
+iris,150,4,3,0.2,9,RDA-KM,0.6100728505285608
+iris,150,4,3,0.2,9,KMeans++ (1 restart),0.0
+iris,150,4,3,0.2,9,KMeans++ (10 restarts),0.0
+iris,150,4,3,0.2,9,GMM-diag,0.0
+iris,150,4,3,0.2,9,Trimmed K-Means (oracle),0.5637510205230709
+wine,178,13,3,0.0,0,RDA-KM,0.9148795960669529
+wine,178,13,3,0.0,0,KMeans++ (1 restart),0.8974949815093207
+wine,178,13,3,0.0,0,KMeans++ (10 restarts),0.8974949815093207
+wine,178,13,3,0.0,0,GMM-diag,0.8635987920128989
+wine,178,13,3,0.0,0,Trimmed K-Means (oracle),0.8974949815093207
+wine,178,13,3,0.0,1,RDA-KM,0.9148795960669529
+wine,178,13,3,0.0,1,KMeans++ (1 restart),0.9148795960669529
+wine,178,13,3,0.0,1,KMeans++ (10 restarts),0.8974949815093207
+wine,178,13,3,0.0,1,GMM-diag,0.9150207134605749
+wine,178,13,3,0.0,1,Trimmed K-Means (oracle),0.8974949815093207
+wine,178,13,3,0.0,2,RDA-KM,0.9148795960669529
+wine,178,13,3,0.0,2,KMeans++ (1 restart),0.8974949815093207
+wine,178,13,3,0.0,2,KMeans++ (10 restarts),0.8974949815093207
+wine,178,13,3,0.0,2,GMM-diag,0.8635987920128989
+wine,178,13,3,0.0,2,Trimmed K-Means (oracle),0.8974949815093207
+wine,178,13,3,0.0,3,RDA-KM,0.38148876747094
+wine,178,13,3,0.0,3,KMeans++ (1 restart),0.8974949815093207
+wine,178,13,3,0.0,3,KMeans++ (10 restarts),0.8974949815093207
+wine,178,13,3,0.0,3,GMM-diag,0.8635987920128989
+wine,178,13,3,0.0,3,Trimmed K-Means (oracle),0.8974949815093207
+wine,178,13,3,0.0,4,RDA-KM,0.9148795960669529
+wine,178,13,3,0.0,4,KMeans++ (1 restart),0.8803997758776985
+wine,178,13,3,0.0,4,KMeans++ (10 restarts),0.8974949815093207
+wine,178,13,3,0.0,4,GMM-diag,0.9150207134605749
+wine,178,13,3,0.0,4,Trimmed K-Means (oracle),0.8974949815093207
+wine,178,13,3,0.0,5,RDA-KM,0.9148795960669529
+wine,178,13,3,0.0,5,KMeans++ (1 restart),0.9148795960669529
+wine,178,13,3,0.0,5,KMeans++ (10 restarts),0.8974949815093207
+wine,178,13,3,0.0,5,GMM-diag,0.9150207134605749
+wine,178,13,3,0.0,5,Trimmed K-Means (oracle),0.9148795960669529
+wine,178,13,3,0.0,6,RDA-KM,0.9148795960669529
+wine,178,13,3,0.0,6,KMeans++ (1 restart),0.8456161913329393
+wine,178,13,3,0.0,6,KMeans++ (10 restarts),0.9148795960669529
+wine,178,13,3,0.0,6,GMM-diag,0.8308979266346823
+wine,178,13,3,0.0,6,Trimmed K-Means (oracle),0.8803997758776985
+wine,178,13,3,0.0,7,RDA-KM,0.9148795960669529
+wine,178,13,3,0.0,7,KMeans++ (1 restart),0.9148795960669529
+wine,178,13,3,0.0,7,KMeans++ (10 restarts),0.8974949815093207
+wine,178,13,3,0.0,7,GMM-diag,0.9150207134605749
+wine,178,13,3,0.0,7,Trimmed K-Means (oracle),0.8974949815093207
+wine,178,13,3,0.0,8,RDA-KM,0.9148795960669529
+wine,178,13,3,0.0,8,KMeans++ (1 restart),0.8803997758776985
+wine,178,13,3,0.0,8,KMeans++ (10 restarts),0.8974949815093207
+wine,178,13,3,0.0,8,GMM-diag,0.9150207134605749
+wine,178,13,3,0.0,8,Trimmed K-Means (oracle),0.8974949815093207
+wine,178,13,3,0.0,9,RDA-KM,0.9148795960669529
+wine,178,13,3,0.0,9,KMeans++ (1 restart),0.8974949815093207
+wine,178,13,3,0.0,9,KMeans++ (10 restarts),0.8974949815093207
+wine,178,13,3,0.0,9,GMM-diag,0.8635987920128989
+wine,178,13,3,0.0,9,Trimmed K-Means (oracle),0.8974949815093207
+wine,178,13,3,0.1,0,RDA-KM,0.37431449262136857
+wine,178,13,3,0.1,0,KMeans++ (1 restart),0.0
+wine,178,13,3,0.1,0,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.1,0,GMM-diag,0.0
+wine,178,13,3,0.1,0,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,178,13,3,0.1,1,RDA-KM,0.37431449262136857
+wine,178,13,3,0.1,1,KMeans++ (1 restart),0.0
+wine,178,13,3,0.1,1,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.1,1,GMM-diag,0.0
+wine,178,13,3,0.1,1,Trimmed K-Means (oracle),-0.00381934509398756
+wine,178,13,3,0.1,2,RDA-KM,0.37105743644151495
+wine,178,13,3,0.1,2,KMeans++ (1 restart),0.38463375161601027
+wine,178,13,3,0.1,2,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.1,2,GMM-diag,0.0
+wine,178,13,3,0.1,2,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,178,13,3,0.1,3,RDA-KM,0.38872424979619347
+wine,178,13,3,0.1,3,KMeans++ (1 restart),0.0
+wine,178,13,3,0.1,3,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.1,3,GMM-diag,0.0
+wine,178,13,3,0.1,3,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,178,13,3,0.1,4,RDA-KM,0.0
+wine,178,13,3,0.1,4,KMeans++ (1 restart),0.0
+wine,178,13,3,0.1,4,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.1,4,GMM-diag,0.0
+wine,178,13,3,0.1,4,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,178,13,3,0.1,5,RDA-KM,0.8974949815093207
+wine,178,13,3,0.1,5,KMeans++ (1 restart),0.0
+wine,178,13,3,0.1,5,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.1,5,GMM-diag,0.0
+wine,178,13,3,0.1,5,Trimmed K-Means (oracle),-0.00381934509398756
+wine,178,13,3,0.1,6,RDA-KM,0.38872424979619347
+wine,178,13,3,0.1,6,KMeans++ (1 restart),0.37431449262136857
+wine,178,13,3,0.1,6,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.1,6,GMM-diag,0.0
+wine,178,13,3,0.1,6,Trimmed K-Means (oracle),0.37617300540451504
+wine,178,13,3,0.1,7,RDA-KM,0.38872424979619347
+wine,178,13,3,0.1,7,KMeans++ (1 restart),0.0
+wine,178,13,3,0.1,7,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.1,7,GMM-diag,0.0
+wine,178,13,3,0.1,7,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,178,13,3,0.1,8,RDA-KM,0.38872424979619347
+wine,178,13,3,0.1,8,KMeans++ (1 restart),0.41423186520088234
+wine,178,13,3,0.1,8,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.1,8,GMM-diag,0.0
+wine,178,13,3,0.1,8,Trimmed K-Means (oracle),-0.005441973296580639
+wine,178,13,3,0.1,9,RDA-KM,0.8974949815093207
+wine,178,13,3,0.1,9,KMeans++ (1 restart),0.0
+wine,178,13,3,0.1,9,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.1,9,GMM-diag,0.0
+wine,178,13,3,0.1,9,Trimmed K-Means (oracle),-0.0036908611295622096
+wine,178,13,3,0.2,0,RDA-KM,0.38872424979619347
+wine,178,13,3,0.2,0,KMeans++ (1 restart),0.0
+wine,178,13,3,0.2,0,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.2,0,GMM-diag,0.0
+wine,178,13,3,0.2,0,Trimmed K-Means (oracle),-0.005179350377350337
+wine,178,13,3,0.2,1,RDA-KM,0.38872424979619347
+wine,178,13,3,0.2,1,KMeans++ (1 restart),0.0
+wine,178,13,3,0.2,1,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.2,1,GMM-diag,0.0
+wine,178,13,3,0.2,1,Trimmed K-Means (oracle),-0.005179350377350337
+wine,178,13,3,0.2,2,RDA-KM,0.0
+wine,178,13,3,0.2,2,KMeans++ (1 restart),0.0
+wine,178,13,3,0.2,2,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.2,2,GMM-diag,0.0
+wine,178,13,3,0.2,2,Trimmed K-Means (oracle),-0.009218006796715968
+wine,178,13,3,0.2,3,RDA-KM,0.0
+wine,178,13,3,0.2,3,KMeans++ (1 restart),0.0
+wine,178,13,3,0.2,3,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.2,3,GMM-diag,0.0
+wine,178,13,3,0.2,3,Trimmed K-Means (oracle),-0.005179350377350337
+wine,178,13,3,0.2,4,RDA-KM,0.0
+wine,178,13,3,0.2,4,KMeans++ (1 restart),0.0
+wine,178,13,3,0.2,4,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.2,4,GMM-diag,0.0
+wine,178,13,3,0.2,4,Trimmed K-Means (oracle),-0.005179350377350337
+wine,178,13,3,0.2,5,RDA-KM,0.37431449262136857
+wine,178,13,3,0.2,5,KMeans++ (1 restart),0.0
+wine,178,13,3,0.2,5,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.2,5,GMM-diag,0.0
+wine,178,13,3,0.2,5,Trimmed K-Means (oracle),-0.01080793004986345
+wine,178,13,3,0.2,6,RDA-KM,0.0
+wine,178,13,3,0.2,6,KMeans++ (1 restart),0.0
+wine,178,13,3,0.2,6,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.2,6,GMM-diag,0.0
+wine,178,13,3,0.2,6,Trimmed K-Means (oracle),0.37476493936816224
+wine,178,13,3,0.2,7,RDA-KM,0.8974949815093207
+wine,178,13,3,0.2,7,KMeans++ (1 restart),0.0
+wine,178,13,3,0.2,7,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.2,7,GMM-diag,0.0
+wine,178,13,3,0.2,7,Trimmed K-Means (oracle),-0.005179350377350337
+wine,178,13,3,0.2,8,RDA-KM,0.37105743644151495
+wine,178,13,3,0.2,8,KMeans++ (1 restart),0.38247004920621813
+wine,178,13,3,0.2,8,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.2,8,GMM-diag,0.0
+wine,178,13,3,0.2,8,Trimmed K-Means (oracle),0.37476493936816224
+wine,178,13,3,0.2,9,RDA-KM,0.8974949815093207
+wine,178,13,3,0.2,9,KMeans++ (1 restart),0.0
+wine,178,13,3,0.2,9,KMeans++ (10 restarts),0.0
+wine,178,13,3,0.2,9,GMM-diag,0.0
+wine,178,13,3,0.2,9,Trimmed K-Means (oracle),-0.005179350377350337
+breast_cancer,569,30,2,0.0,0,RDA-KM,0.6945559834654139
+breast_cancer,569,30,2,0.0,0,KMeans++ (1 restart),0.676504895633523
+breast_cancer,569,30,2,0.0,0,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,569,30,2,0.0,0,GMM-diag,0.6779411384513467
+breast_cancer,569,30,2,0.0,0,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,569,30,2,0.0,1,RDA-KM,0.6945559834654139
+breast_cancer,569,30,2,0.0,1,KMeans++ (1 restart),0.676504895633523
+breast_cancer,569,30,2,0.0,1,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,569,30,2,0.0,1,GMM-diag,0.6779411384513467
+breast_cancer,569,30,2,0.0,1,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,569,30,2,0.0,2,RDA-KM,0.6945559834654139
+breast_cancer,569,30,2,0.0,2,KMeans++ (1 restart),0.6536246043910179
+breast_cancer,569,30,2,0.0,2,KMeans++ (10 restarts),0.6707206476880808
+breast_cancer,569,30,2,0.0,2,GMM-diag,0.6779411384513467
+breast_cancer,569,30,2,0.0,2,Trimmed K-Means (oracle),0.6707206476880808
+breast_cancer,569,30,2,0.0,3,RDA-KM,0.6945559834654139
+breast_cancer,569,30,2,0.0,3,KMeans++ (1 restart),0.6536246043910179
+breast_cancer,569,30,2,0.0,3,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,569,30,2,0.0,3,GMM-diag,0.6779411384513467
+breast_cancer,569,30,2,0.0,3,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,569,30,2,0.0,4,RDA-KM,0.6945559834654139
+breast_cancer,569,30,2,0.0,4,KMeans++ (1 restart),0.676504895633523
+breast_cancer,569,30,2,0.0,4,KMeans++ (10 restarts),0.6707206476880808
+breast_cancer,569,30,2,0.0,4,GMM-diag,0.6779411384513467
+breast_cancer,569,30,2,0.0,4,Trimmed K-Means (oracle),0.6707206476880808
+breast_cancer,569,30,2,0.0,5,RDA-KM,0.6945559834654139
+breast_cancer,569,30,2,0.0,5,KMeans++ (1 restart),0.676504895633523
+breast_cancer,569,30,2,0.0,5,KMeans++ (10 restarts),0.6707206476880808
+breast_cancer,569,30,2,0.0,5,GMM-diag,0.6779411384513467
+breast_cancer,569,30,2,0.0,5,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,569,30,2,0.0,6,RDA-KM,0.6945559834654139
+breast_cancer,569,30,2,0.0,6,KMeans++ (1 restart),0.6536246043910179
+breast_cancer,569,30,2,0.0,6,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,569,30,2,0.0,6,GMM-diag,0.6779411384513467
+breast_cancer,569,30,2,0.0,6,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,569,30,2,0.0,7,RDA-KM,0.6945559834654139
+breast_cancer,569,30,2,0.0,7,KMeans++ (1 restart),0.676504895633523
+breast_cancer,569,30,2,0.0,7,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,569,30,2,0.0,7,GMM-diag,0.6779411384513467
+breast_cancer,569,30,2,0.0,7,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,569,30,2,0.0,8,RDA-KM,0.6945559834654139
+breast_cancer,569,30,2,0.0,8,KMeans++ (1 restart),0.676504895633523
+breast_cancer,569,30,2,0.0,8,KMeans++ (10 restarts),0.6707206476880808
+breast_cancer,569,30,2,0.0,8,GMM-diag,0.6779411384513467
+breast_cancer,569,30,2,0.0,8,Trimmed K-Means (oracle),0.6707206476880808
+breast_cancer,569,30,2,0.0,9,RDA-KM,0.6945559834654139
+breast_cancer,569,30,2,0.0,9,KMeans++ (1 restart),0.6536246043910179
+breast_cancer,569,30,2,0.0,9,KMeans++ (10 restarts),0.6536246043910179
+breast_cancer,569,30,2,0.0,9,GMM-diag,0.6779411384513467
+breast_cancer,569,30,2,0.0,9,Trimmed K-Means (oracle),0.6536246043910179
+breast_cancer,569,30,2,0.1,0,RDA-KM,0.0
+breast_cancer,569,30,2,0.1,0,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.1,0,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.1,0,GMM-diag,0.0
+breast_cancer,569,30,2,0.1,0,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.1,1,RDA-KM,0.0
+breast_cancer,569,30,2,0.1,1,KMeans++ (1 restart),0.6063723906967318
+breast_cancer,569,30,2,0.1,1,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.1,1,GMM-diag,0.06202339997186727
+breast_cancer,569,30,2,0.1,1,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.1,2,RDA-KM,0.0
+breast_cancer,569,30,2,0.1,2,KMeans++ (1 restart),0.6595221747702023
+breast_cancer,569,30,2,0.1,2,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.1,2,GMM-diag,0.036412727328949256
+breast_cancer,569,30,2,0.1,2,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.1,3,RDA-KM,0.0
+breast_cancer,569,30,2,0.1,3,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.1,3,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.1,3,GMM-diag,0.0
+breast_cancer,569,30,2,0.1,3,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.1,4,RDA-KM,0.0
+breast_cancer,569,30,2,0.1,4,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.1,4,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.1,4,GMM-diag,0.0
+breast_cancer,569,30,2,0.1,4,Trimmed K-Means (oracle),0.7020303416728153
+breast_cancer,569,30,2,0.1,5,RDA-KM,0.6826899349326936
+breast_cancer,569,30,2,0.1,5,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.1,5,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.1,5,GMM-diag,0.0
+breast_cancer,569,30,2,0.1,5,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.1,6,RDA-KM,0.0
+breast_cancer,569,30,2,0.1,6,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.1,6,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.1,6,GMM-diag,0.0
+breast_cancer,569,30,2,0.1,6,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,569,30,2,0.1,7,RDA-KM,0.0
+breast_cancer,569,30,2,0.1,7,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.1,7,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.1,7,GMM-diag,0.0
+breast_cancer,569,30,2,0.1,7,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.1,8,RDA-KM,0.0
+breast_cancer,569,30,2,0.1,8,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.1,8,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.1,8,GMM-diag,0.0
+breast_cancer,569,30,2,0.1,8,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,569,30,2,0.1,9,RDA-KM,0.6826899349326936
+breast_cancer,569,30,2,0.1,9,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.1,9,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.1,9,GMM-diag,0.0
+breast_cancer,569,30,2,0.1,9,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.2,0,RDA-KM,0.0
+breast_cancer,569,30,2,0.2,0,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.2,0,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.2,0,GMM-diag,0.0
+breast_cancer,569,30,2,0.2,0,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.2,1,RDA-KM,0.0
+breast_cancer,569,30,2,0.2,1,KMeans++ (1 restart),0.5951190609969947
+breast_cancer,569,30,2,0.2,1,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.2,1,GMM-diag,0.04448826572591017
+breast_cancer,569,30,2,0.2,1,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.2,2,RDA-KM,0.0
+breast_cancer,569,30,2,0.2,2,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.2,2,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.2,2,GMM-diag,0.03908233795881894
+breast_cancer,569,30,2,0.2,2,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.2,3,RDA-KM,0.0
+breast_cancer,569,30,2,0.2,3,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.2,3,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.2,3,GMM-diag,0.0
+breast_cancer,569,30,2,0.2,3,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,569,30,2,0.2,4,RDA-KM,0.0
+breast_cancer,569,30,2,0.2,4,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.2,4,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.2,4,GMM-diag,0.0
+breast_cancer,569,30,2,0.2,4,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.2,5,RDA-KM,0.0
+breast_cancer,569,30,2,0.2,5,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.2,5,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.2,5,GMM-diag,0.0
+breast_cancer,569,30,2,0.2,5,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,569,30,2,0.2,6,RDA-KM,0.0
+breast_cancer,569,30,2,0.2,6,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.2,6,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.2,6,GMM-diag,0.0
+breast_cancer,569,30,2,0.2,6,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,569,30,2,0.2,7,RDA-KM,0.0
+breast_cancer,569,30,2,0.2,7,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.2,7,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.2,7,GMM-diag,0.0
+breast_cancer,569,30,2,0.2,7,Trimmed K-Means (oracle),0.0048283446965917305
+breast_cancer,569,30,2,0.2,8,RDA-KM,0.0
+breast_cancer,569,30,2,0.2,8,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.2,8,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.2,8,GMM-diag,0.0
+breast_cancer,569,30,2,0.2,8,Trimmed K-Means (oracle),0.003344342074076207
+breast_cancer,569,30,2,0.2,9,RDA-KM,0.0
+breast_cancer,569,30,2,0.2,9,KMeans++ (1 restart),0.0
+breast_cancer,569,30,2,0.2,9,KMeans++ (10 restarts),0.0
+breast_cancer,569,30,2,0.2,9,GMM-diag,0.0
+breast_cancer,569,30,2,0.2,9,Trimmed K-Means (oracle),0.003344342074076207
